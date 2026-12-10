@@ -1,37 +1,52 @@
-cyberboz69
+██████╗ ██████╗  ██████╗
+██╔════╝██╔═══██╗██╔════╝
+█████╗  ██║   ██║██║
+██╔══╝  ██║   ██║██║
+██║     ╚██████╔╝╚██████╗
+╚═╝      ╚═════╝  ╚═════╝
 
-"SELF-TAUGHT DEVELOPER" · "PYTHON ENTHUSIAST"
+<h1 align="center">CYBERBOZ69</h1><p align="center">
+  <b>DEVELOPER IN PROGRESS</b>
+  <br>
+  <code>PYTHON</code> &nbsp; / &nbsp; <code>AUTOMATION</code> &nbsp; / &nbsp; <code>BOT DEVELOPMENT</code>
+</p><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=9B111E&height=2&section=header" width="100%">
+</p>"01 / WHOAMI"
 
-Building things, learning by doing.
+class Developer:
+    def __init__(self):
+        self.username = "cyberboz69"
+        self.role = "Self-taught Developer"
+        self.language = ["Python"]
+        self.interests = [
+            "Telegram Bots",
+            "Automation",
+            "Artificial Intelligence",
+            "Open Source"
+        ]
 
-I'm a beginner developer interested in Python, automation, Telegram bots and software development. I enjoy experimenting with ideas and turning them into real projects.
+    def mindset(self):
+        return "Build. Break. Learn. Repeat."
 
----
+"02 / TECH STACK"
 
-ABOUT
+<p>
+  <img src="https://skillicons.dev/icons?i=python,git,github,linux,vscode,html,css&theme=dark" />
+</p>"03 / CURRENT FOCUS"
 
-- Currently learning Python
-- Exploring APIs and automation
-- Building Telegram bots
-- Improving my development skills every day
+- Building useful Telegram bots.
+- Learning Python and backend development.
+- Exploring AI integrations and APIs.
+- Improving through real-world projects.
 
-TECH STACK
+"04 / CONNECT"
 
-"Python" "Git" "GitHub" "Linux" "HTML" "CSS" "APIs"
-
-CURRENT INTERESTS
-
-- Bot Development
-- Artificial Intelligence
-- Automation
-- Open Source
-
----
-
-CONNECT
-
-GitHub: "@cyberboz69" (https://github.com/cyberboz69)
-
----
-
-<sub>Learn. Build. Improve. Repeat.</sub>
+<p>
+  <a href="https://github.com/cyberboz69">
+    <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=9B111E&height=2&section=footer" width="100%">
+  <br>
+  <sub>LESS TALK. MORE CODE.</sub>
+</p>
