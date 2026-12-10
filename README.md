@@ -1,46 +1,37 @@
-"cyberboz69"
+cyberboz69
 
-<p align="left">
-  <samp>SELF-TAUGHT DEVELOPER &nbsp;·&nbsp; PYTHON ENTHUSIAST</samp>
-</p>Building things, exploring technology, and turning ideas into working projects.
+"SELF-TAUGHT DEVELOPER" · "PYTHON ENTHUSIAST"
 
-"GitHub" (https://github.com/cyberboz69) · "Repositories" (https://github.com/cyberboz69?tab=repositories)
+Building things, learning by doing.
+
+I'm a beginner developer interested in Python, automation, Telegram bots and software development. I enjoy experimenting with ideas and turning them into real projects.
 
 ---
 
-About
+ABOUT
 
-I'm a self-taught developer interested in building useful software and exploring how technology works.
+- Currently learning Python
+- Exploring APIs and automation
+- Building Telegram bots
+- Improving my development skills every day
 
-- Learning Python and software development.
-- Building Telegram bots and automation tools.
-- Exploring artificial intelligence and APIs.
-- Improving my skills through hands-on projects.
-- Working towards becoming a better developer, one project at a time.
+TECH STACK
 
-Technologies
+"Python" "Git" "GitHub" "Linux" "HTML" "CSS" "APIs"
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,git,github,linux,vscode,html,css&theme=dark" />
-</p>What I'm interested in
+CURRENT INTERESTS
 
-Area| Focus
-Python| Software development
-Automation| Tools and workflows
-Telegram| Bots and integrations
-AI| Intelligent applications
-Open Source| Learning and collaboration
+- Bot Development
+- Artificial Intelligence
+- Automation
+- Open Source
 
-GitHub activity
+---
 
-<p align="left">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=cyberboz69&show_icons=true&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&text_color=9CA3AF&hide_title=false" />
-</p><p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyberboz69&layout=compact&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=9CA3AF" />
-</p>---
+CONNECT
 
-<p align="left">
-  <samp>Currently learning. Constantly building. Always curious.</samp>
-</p><p align="left">
-  <sub>© 2026 · cyberboz69</sub>
-</p>
+GitHub: "@cyberboz69" (https://github.com/cyberboz69)
+
+---
+
+<sub>Learn. Build. Improve. Repeat.</sub>
